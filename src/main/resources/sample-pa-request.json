@@ -1,0 +1,47 @@
+{
+  "paReferenceId": "TEST123456",
+  "paPriorityIndicator": "S",
+  "benefitsCoordination": {
+    "payerId": "80840",
+    "payerName": "CVS CAREMARK",
+    "cardholderId": "ZYX123456789",
+    "groupId": "RX1234"
+  },
+  "patient": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "dateOfBirth": "1980-05-15",
+    "gender": "M",
+    "address": {
+      "addressLine1": "123 Main Street",
+      "city": "Anytown",
+      "state": "CA",
+      "postalCode": "12345"
+    }
+  },
+  "prescriber": {
+    "npi": "1234567890",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "phone": "5551234567",
+    "fax": "5559876543",
+    "address": {
+      "addressLine1": "456 Medical Plaza",
+      "city": "Healthcare City",
+      "state": "CA",
+      "postalCode": "54321"
+    }
+  },
+  "medication": {
+    "drugDescription": "OZEMPIC 0.5MG PEN",
+    "productCode": "00169409011",
+    "productCodeQualifier": "ND",
+    "quantity": "1",
+    "quantityUnit": "C48542",
+    "daysSupply": "30",
+    "substitutions": "0",
+    "diagnosisCode": "E11.9",
+    "diagnosisQualifier": "ABF",
+    "diagnosisDescription": "Type 2 diabetes mellitus without complications"
+  }
+}
